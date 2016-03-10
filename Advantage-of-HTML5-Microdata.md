@@ -25,25 +25,40 @@ Reviews and ratings – A common interchange format describing reviews and ratin
 
 Every business web site has a contact us page, The main purpose of contact us page is to tell your visitors the ways to get in touch with you, other important reason is tell search bots what business you belong to, what tmings you are available and where exactly to plot in the map and any other information that helps it put your business in context. It’s really very important to mark up this information in your page itself to insure the right data goes in the right fields.
 with following style
-<div itemscope itemtype="http://data-vocabulary.org/Organization"> 
-<h2 itemprop="name">Legendary Code</h2>
-Always on the move! This text will be displayed on the web page but won’t be machine processed because its parent tag doesn’t have a specific itemprop. 
-<div itemprop="address" itemscope itemtype="http://data-vocabulary.org/Address">
-<span itemprop="street-address">E Capitol St NE & 1st St</span>, 
-<span itemprop="locality">Washington</span>, 
-<span itemprop="region">DC</span> 
-<span itemprop="postal-code">20002</span>
-</div>
-<span itemprop="geo" itemscope 
-itemtype="http://www.data-vocabulary.org/Geo/"
-style="display:none"><!—Don’t display in UI-->
-    <span itemprop="latitude">38.5323 N</span>  
-    <span itemprop="longitude">77.0040 W</span>  
-</span>  
-Call us at: <span itemprop="tel">555-555-5555</span>
-<div>
-<a href="http://www.legendarycode.com" itemprop="url"> http://www.legendarycode.com</a>
-</div>
-</div>
+
+Example of Code:
+
+This example creates a big list with a nested list for each item on the page, each with all of the property names used in that item.
+
+var outer = document.createElement('ul');
+var items = document.getItems();
+for (var item = 0; item < items.length; item += 1) {
+  var itemLi = document.createElement('li');
+  var inner = document.createElement('ul');
+  for (var name = 0; name < items[item].properties.names.length; name += 1) {
+    var propLi = document.createElement('li');
+    propLi.appendChild(document.createTextNode(items[item].properties.names[name]));
+    inner.appendChild(propLi);
+  }
+  itemLi.appendChild(inner);
+  outer.appendChild(itemLi);
+}
+document.body.appendChild(outer);
+If faced with the following from an earlier example:
+
+<section itemscope itemtype="http://example.org/place#Hyderabad">
+ <h1 itemprop="name http://example.com/fn">Hyderabad</h1>
+ <p itemprop="desc">Hyderabad is capital city of telangana and fifth largest city
+in  India <span
+ itemprop="http://example.com/monument">charminar</span> </p>
+ </section>
+
+This codewould result in the following output:
+
+1.name
+2.http://example.com/fn
+3.desc
+4. http://example.com/monument
+
 Thats it for now any updates please let me know [here](http://www.vividdesignconsultants.com/)
 
