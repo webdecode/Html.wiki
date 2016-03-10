@@ -57,8 +57,7 @@ This codewould result in the following output:
 
 1. Name
 2. Description of city
-3. 5th largest city in India
-4. Monument in city
+3. Monument in city
 
 Thats it for now any updates please let me know [here](http://www.vividdesignconsultants.com/)
 
