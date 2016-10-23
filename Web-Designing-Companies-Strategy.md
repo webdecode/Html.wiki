@@ -1,4 +1,4 @@
-![Web Design Company in Hyderabad](http://www.vividdesignconsultants.com)
+![Web Design Company in Hyderabad](http://www.vividdesignconsultants.com/images/Web-designing-company-in-hyderabad-vivid-design-consultants-1.jpg)
 
 A great website doesn’t start with design. You may only see what’s on the surface — a well-designed and well-functioning website.  But behind it is weeks, sometimes months, of strategic planning. But overhauling the entire look was a major undertaking. We needed a clear strategy and plan before we jumped into the design process. You would never build a house without a plan. Even before you meet with your contractors, you have an idea of what you want out of your house. The same goes for your website. [Web Design Companies](http://www.vividdesignconsultants.com) are Not allocating the time and resources necessary to strategically plan your website is the biggest mistake many web companies make. While these steps will vary based on your company’s needs, here’s what a well-developed tactical Web strategy should look like:
 
